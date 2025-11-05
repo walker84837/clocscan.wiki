@@ -1,5 +1,3 @@
-# JSON configuration
-
 clocscan is configured with a JSON file that describes which file extensions are considered “code”, which files and folders to ignore, and how comments are recognised when counting source lines of code (SLOC).
 
 ## Table of Contents
