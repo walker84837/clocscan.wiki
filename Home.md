@@ -19,7 +19,7 @@ cargo build --release
 cargo run --release -- /path/to/project
 ```
 
-*Full usage is in the README; this Wiki focuses on internal structure and notes for contributors.*
+*Full usage is in the README; this wiki focuses on internal structure, notes for contributors, and setting up clocscan (configuration).*
 
 ## How it works (high level overview)
 
