@@ -1,5 +1,3 @@
-# Home
-
 Welcome! This is the quick, practical landing page for the clocscan wiki.
 
 If you already read the README, consider this a compact reference you can use while digging into the code or contributing.
